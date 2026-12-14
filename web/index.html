@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ateliê • Gestão de semijoias</title>
+<link rel="stylesheet" href="/estilo.css">
+<header><div><strong>✧ Ateliê</strong><nav><button>Estoque</button><button>Histórico</button><button>Relatório</button></nav><small>GESTÃO DE SEMIJOIAS</small></div></header>
+<main>
+<section><h1>Estoque</h1><div class="acoes"><button id="entrada">+ Entrada</button><button id="venda">Registrar venda</button><button class="principal" id="nova">+ Nova peça</button></div></section>
+<div id="resumo"></div>
+<article>
+<section><h2>Catálogo</h2><input id="busca" type="search" placeholder="Buscar peça…" aria-label="Buscar peça"><select id="filtro" aria-label="Filtrar"></select></section>
+<div class="tabela"><table><thead></thead><tbody></tbody></table></div>
+<p id="aviso" role="status"></p>
+</article>
+</main>
+<dialog><form><section><h2></h2><button type="button" aria-label="Fechar" id="fechar">×</button></section>
+<div id="campos"></div><p role="alert"></p><button class="principal" type="submit">Confirmar</button></form></dialog>
+<script type="module" src="/app.js"></script>
+</html>

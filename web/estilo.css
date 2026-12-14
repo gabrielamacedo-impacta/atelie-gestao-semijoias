@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6f2;color:#41281f;font:16px Arial,sans-serif}
+header{background:#4f2b1f;color:#fff9ee}
+header div,main{width:min(1100px,92%);margin:auto}
+header div,section,nav,.acoes{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header div{min-height:84px;justify-content:space-between}
+strong,h1,h2,b{font:normal 36px Georgia,serif;letter-spacing:-1px}
+small{font-size:11px;letter-spacing:2px;color:#edd6bd}
+button,input,select{font:inherit;border-radius:9px;border:1px solid #dbd3ca;background:white;color:inherit;padding:12px 16px}
+button{cursor:pointer;font-weight:600;font-size:15px}
+button:hover{background:#eee5d9;color:#452316}
+nav button{color:#ebdcd4;background:transparent;border-color:transparent}
+.ativo{background:#70493b;color:white}
+.principal,#resumo div:first-child{background:#4f2b1f;color:white;border-color:#4f2b1f}
+.principal:hover{background:#744330}
+h1,h2{margin:0 auto 0 0}
+h1{font-size:46px}
+h2{font-size:27px}
+main{padding:40px 0}
+#resumo{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+article,#resumo div,dialog{background:white;border:1px solid #e9e2db;border-radius:16px;overflow:hidden}
+#resumo div{padding:24px;background:#efe9df;border:none}
+#resumo div:last-child{background:#e1e9de}
+b{display:block;margin-top:10px}
+article section,dialog{padding:24px}
+.tabela{overflow:auto}
+table{width:100%;text-align:left;border-collapse:collapse;white-space:nowrap}
+th,td{padding:17px 24px;border-top:1px solid #eee9e3}
+th{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#766860;background:#fbfaf8}
+td:first-child{font-weight:bold}
+span{display:inline-block;padding:6px 12px;border-radius:16px;background:#e4eee6;color:#316049;font-size:14px}
+.baixo{background:#ffebd7;color:#91480b}
+#aviso{margin:18px 24px;color:#67594f}
+dialog{color:inherit;width:min(430px,95%);overflow:auto}
+dialog::backdrop{background:#2a170f66}
+label{display:block;margin:20px 0 0;font-weight:bold}
+form input,form select,form .principal{width:100%;margin-top:8px;font-weight:normal}
+form p{color:#ad3417}
+@media(max-width:760px){
+header div{padding:14px 0}small{display:none}nav,.acoes{gap:4px}button{padding:10px;font-size:13px}
+#resumo{grid-template-columns:1fr;gap:6px}#resumo div{padding:14px}b{font-size:24px;display:inline;margin-left:12px}h1{font-size:36px}article section>*{width:100%}
+}
